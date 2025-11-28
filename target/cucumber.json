@@ -1,0 +1,736 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-11-28T21:45:36.229Z",
+        "line": 17,
+        "name": "As a user, I want to login to the Practice Automation Website with valid credentials,",
+        "description": "so that I can use the website",
+        "id": "practice-automation-website-login-testing;as-a-user--i-want-to-login-to-the-practice-automation-website-with-valid-credentials-;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 992500,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Open the browser",
+            "match": {
+              "location": "com.stepdef.StepDef.open_the_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 499900,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "pass the PracticeAutomation website URL \"https://practicetestautomation.com/practice-test-login/\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://practicetestautomation.com/practice-test-login/\"",
+                  "offset": 40
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_the_practice_automation_website_url(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Enter the username \"student\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"student\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_username(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Enter the password \"Password123\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Password123\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on Submit button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_submit_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "validate Login is successful",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_login_is_successful()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Quit all browser",
+            "match": {
+              "location": "com.stepdef.StepDef.quit_all_browser()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@functional"
+          },
+          {
+            "name": "@TC1"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-28T21:45:36.249Z",
+        "line": 18,
+        "name": "As a user, I want to login to the Practice Automation Website with valid credentials,",
+        "description": "so that I can use the website",
+        "id": "practice-automation-website-login-testing;as-a-user--i-want-to-login-to-the-practice-automation-website-with-valid-credentials-;;3",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 496000,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Open the browser",
+            "match": {
+              "location": "com.stepdef.StepDef.open_the_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 496000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "pass the PracticeAutomation website URL \"https://practicetestautomation.com/practice-test-login/\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://practicetestautomation.com/practice-test-login/\"",
+                  "offset": 40
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_the_practice_automation_website_url(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Enter the username \"student\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"student\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_username(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 496000,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Enter the password \"wijoifwjoij\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"wijoifwjoij\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on Submit button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_submit_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 497400,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "validate Login is successful",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_login_is_successful()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Quit all browser",
+            "match": {
+              "location": "com.stepdef.StepDef.quit_all_browser()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@functional"
+          },
+          {
+            "name": "@TC1"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-28T21:45:36.257Z",
+        "line": 19,
+        "name": "As a user, I want to login to the Practice Automation Website with valid credentials,",
+        "description": "so that I can use the website",
+        "id": "practice-automation-website-login-testing;as-a-user--i-want-to-login-to-the-practice-automation-website-with-valid-credentials-;;4",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Open the browser",
+            "match": {
+              "location": "com.stepdef.StepDef.open_the_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "pass the PracticeAutomation website URL \"https://practicetestautomation.com/practice-test-login/\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://practicetestautomation.com/practice-test-login/\"",
+                  "offset": 40
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_the_practice_automation_website_url(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Enter the username \"afijwij\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"afijwij\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_username(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 496300,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Enter the password \"Password123\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Password123\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on Submit button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_submit_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 494300,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "validate Login is successful",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_login_is_successful()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Quit all browser",
+            "match": {
+              "location": "com.stepdef.StepDef.quit_all_browser()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@functional"
+          },
+          {
+            "name": "@TC1"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-28T21:45:36.263Z",
+        "line": 20,
+        "name": "As a user, I want to login to the Practice Automation Website with valid credentials,",
+        "description": "so that I can use the website",
+        "id": "practice-automation-website-login-testing;as-a-user--i-want-to-login-to-the-practice-automation-website-with-valid-credentials-;;5",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Open the browser",
+            "match": {
+              "location": "com.stepdef.StepDef.open_the_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "pass the PracticeAutomation website URL \"https://practicetestautomation.com/practice-test-login/\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://practicetestautomation.com/practice-test-login/\"",
+                  "offset": 40
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_the_practice_automation_website_url(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Enter the username \"student\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"student\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_username(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Enter the password \"\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on Submit button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_submit_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 462300,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "validate Login is successful",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_login_is_successful()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Quit all browser",
+            "match": {
+              "location": "com.stepdef.StepDef.quit_all_browser()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@functional"
+          },
+          {
+            "name": "@TC1"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-28T21:45:36.267Z",
+        "line": 21,
+        "name": "As a user, I want to login to the Practice Automation Website with valid credentials,",
+        "description": "so that I can use the website",
+        "id": "practice-automation-website-login-testing;as-a-user--i-want-to-login-to-the-practice-automation-website-with-valid-credentials-;;6",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Open the browser",
+            "match": {
+              "location": "com.stepdef.StepDef.open_the_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "pass the PracticeAutomation website URL \"https://practicetestautomation.com/practice-test-login/\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://practicetestautomation.com/practice-test-login/\"",
+                  "offset": 40
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_the_practice_automation_website_url(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 496200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Enter the username \"\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_username(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Enter the password \"Password123\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Password123\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on Submit button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_submit_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "validate Login is successful",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_login_is_successful()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Quit all browser",
+            "match": {
+              "location": "com.stepdef.StepDef.quit_all_browser()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@functional"
+          },
+          {
+            "name": "@TC1"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-28T21:45:36.273Z",
+        "line": 22,
+        "name": "As a user, I want to login to the Practice Automation Website with valid credentials,",
+        "description": "so that I can use the website",
+        "id": "practice-automation-website-login-testing;as-a-user--i-want-to-login-to-the-practice-automation-website-with-valid-credentials-;;7",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "Open the browser",
+            "match": {
+              "location": "com.stepdef.StepDef.open_the_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "pass the PracticeAutomation website URL \"https://practicetestautomation.com/practice-test-login/\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://practicetestautomation.com/practice-test-login/\"",
+                  "offset": 40
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_the_practice_automation_website_url(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 495600,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Enter the username \"\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_username(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Enter the password \"\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"\"",
+                  "offset": 19
+                }
+              ],
+              "location": "com.stepdef.StepDef.enter_the_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 496000,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on Submit button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_submit_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "validate Login is successful",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_login_is_successful()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Quit all browser",
+            "match": {
+              "location": "com.stepdef.StepDef.quit_all_browser()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@functional"
+          },
+          {
+            "name": "@TC1"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      }
+    ],
+    "name": "Practice Automation website login testing",
+    "description": "Description: User should already have an account in Practice Automation exercise website",
+    "id": "practice-automation-website-login-testing",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/PracAutomation.feature",
+    "tags": [
+      {
+        "name": "@functional",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
